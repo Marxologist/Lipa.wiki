@@ -1,2 +1,3 @@
 Welcome to the Lipa wiki!
 Hello!
+Please wait...
